@@ -1,0 +1,173 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    color: #228B22; /* Hijau daun */
+    background-color: #F5F5DC; /* Beige harmonis */
+}
+
+h1, h2, h3 {
+    font-family: 'Times New Roman', serif; /* Serif untuk tema Jawa */
+}
+
+h1 {
+    font-size: 3rem;
+}
+
+h2 {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Header */
+header {
+    background-color: #8B4513; /* Coklat mewah */
+    color: #FFD700; /* Kuning */
+    padding: 1rem 0;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 100;
+}
+
+header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo h2 {
+    font-size: 1.5rem;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+}
+
+nav ul li {
+    margin-left: 2rem;
+}
+
+nav ul li a {
+    color: #FFD700;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav ul li a:hover {
+    color: #228B22;
+}
+
+/* Hero */
+.hero {
+    background-image: url('https://images.unsplash.com/photo-1555396273-367ea4eb4db5?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80'); /* Placeholder untuk rumah makan adat Jawa */
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+    padding-top: 80px; /* Offset header */
+}
+
+.hero-content {
+    background-color: rgba(139, 69, 19, 0.7); /* Semi-transparent coklat */
+    padding: 2rem;
+    border-radius: 10px;
+}
+
+.btn {
+    display: inline-block;
+    background-color: #FFD700;
+    color: #8B4513;
+    padding: 0.5rem 1rem;
+    text-decoration: none;
+    border-radius: 5px;
+    margin-top: 1rem;
+}
+
+.btn:hover {
+    background-color: #228B22;
+    color: white;
+}
+
+/* Sections */
+section {
+    padding: 4rem 0;
+}
+
+.menu, .about, .contact {
+    background-color: #FFF8DC; /* Cream */
+}
+
+.menu .container {
+    text-align: center;
+}
+
+.menu-categories {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+}
+
+.category {
+    flex: 1;
+    min-width: 200px;
+    margin: 1rem;
+}
+
+.category h3 {
+    color: #8B4513;
+}
+
+.category ul {
+    list-style: none;
+    padding: 0;
+}
+
+.category ul li {
+    margin: 0.5rem 0;
+}
+
+/* Footer */
+footer {
+    background-color: #8B4513;
+    color: #FFD700;
+    text-align: center;
+    padding: 1rem 0;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    nav ul {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    nav ul li {
+        margin: 0.5rem 0;
+    }
+
+    .menu-categories {
+        flex-direction: column;
+    }
+
+    h1 {
+        font-size: 2rem;
+    }
+}
